@@ -23,6 +23,7 @@
       "iconURL": "https://github.com/luckydonald/rucklicht/raw/refs/heads/mane/docs/rucklicht-icon.svg",
       "tintColor": "#FF1500",
       "category": "utilities",
+      "beta": true,
       "versions": [
         {
           "version": "1.0",
