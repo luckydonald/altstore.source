@@ -10,6 +10,9 @@
   "website": "https://github.com/luckydonald/altstore.source",
   "fediUsername": "luckylucy",
   "tintColor": "#FF00C8",
+  "featuredApps": [
+    "luckylucy.rucklicht.ios"
+  ],
   "apps": [
     {
       "name": "Rücklicht",
