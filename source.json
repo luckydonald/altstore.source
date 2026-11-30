@@ -1,0 +1,38 @@
+{
+  "name": "luckylucy's Apps",
+  "subtitle": "My Apps and such",
+  "localizedSubtitles": {
+    "en": "",
+    "en-US": "My Apps and such"
+  },
+  "description": "A collection of my apps.",
+  "iconURL": "https://avatars.githubusercontent.com/u/2737108?v=4",
+  "website": "https://github.com/luckydonald/altstore.source",
+  "fediUsername": "luckylucy",
+  "tintColor": "#FF00C8",
+  "apps": [
+    {
+      "name": "Rücklicht",
+      "bundleIdentifier": "luckylucy.rucklicht.ios",
+      "marketplaceID": "6840843160",
+      "developerName": "luckylucy",
+      "localizedDescription": "Quickly have a bicycle light.",
+      "iconURL": "https://github.com/luckydonald/rucklicht/raw/refs/heads/mane/docs/rucklicht-icon.svg",
+      "tintColor": "#FF1500",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-30T04:23:18Z",
+          "downloadURL": "",
+          "size": 0
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
